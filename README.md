@@ -4,6 +4,8 @@
 
 **Software Developer · AI & Automation · Full-Stack Web Development**
 
+**1,221+ contributions in 2026 and counting**
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI-powered+software;Engineering+web+platforms;Automating+workflows+and+data+pipelines;Exploring+security+and+systems)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-UzumakiNaruto123er-181717?style=flat-square&logo=github)](https://github.com/UzumakiNaruto123er)
@@ -77,12 +79,7 @@ This index includes **all 44 public repositories** currently visible on my GitHu
 <details>
 <summary><strong>My public repositories</strong></summary>
 
-- [UzumakiNaruto123er](https://github.com/UzumakiNaruto123er/UzumakiNaruto123er) — This profile README repository
 - [Discord-Data-Cleanup](https://github.com/UzumakiNaruto123er/Discord-Data-Cleanup) — Discord Touch Wiper privacy-cleanup utility
-- [XO](https://github.com/UzumakiNaruto123er/XO) — Team-built command-line Tic-Tac-Toe game in C
-- [smartstich](https://github.com/UzumakiNaruto123er/smartstich)
-- [walkpapers](https://github.com/UzumakiNaruto123er/walkpapers)
-- [exemple](https://github.com/UzumakiNaruto123er/exemple)
 
 </details>
 
