@@ -1,12 +1,12 @@
 <div align="center">
 
-# Mohamed Amin Guesmi
+# Mohamed Amin G+
 
-### Software Developer · Automation & AI Enthusiast · Web Builder
+### Software Developer · Automation & AI Enthusiast · Web Developer
 
-Building useful software, automating workflows, and exploring the intersection of web development and AI.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+AI+and+intelligent+automation;Developing+web+apps+and+developer+tools;Always+learning%2C+building%2C+improving)](https://git.io/typing-svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-UzumakiNaruto123er-181717?style=for-the-badge&logo=github)](https://github.com/UzumakiNaruto123er)
+[![GitHub](https://img.shields.io/badge/GitHub-UzumakiNaruto123er-181717?style=flat-square&logo=github)](https://github.com/UzumakiNaruto123er)
 
 </div>
 
@@ -14,14 +14,14 @@ Building useful software, automating workflows, and exploring the intersection o
 
 ## About
 
-I'm a developer focused on turning ideas into practical software. I enjoy building web applications, automation tools, and AI-powered workflows while continuously improving my engineering skills.
+I build practical software, automate repetitive workflows, and explore ways to make development more efficient. My interests span backend and web development, AI-powered tools, data extraction, and software engineering.
 
-- **Development:** Python, JavaScript, Node.js, and C
-- **Web technologies:** HTML, CSS, modern frontend development, and APIs
-- **Automation:** Web scraping, data extraction, and workflow automation
-- **Interests:** AI tooling, software engineering, financial-market research, and open-source projects
+- **Languages:** Python, JavaScript, C
+- **Web development:** HTML, CSS, Node.js, APIs
+- **Automation:** Web scraping, data processing, workflow automation
+- **Current interests:** AI tooling, local models, developer tools, and financial-market research
 
-## Tech Stack
+## Technologies
 
 <div align="center">
 
@@ -36,27 +36,18 @@ I'm a developer focused on turning ideas into practical software. I enjoy buildi
 
 </div>
 
-## What I Build
+## Featured Work
 
-- **Web applications** — responsive interfaces, backend integrations, and full-stack features.
-- **Automation systems** — scripts and tools that reduce repetitive work and streamline processes.
-- **AI-assisted tools** — practical experiments with local models, APIs, and developer workflows.
-- **Data extraction tools** — web scraping, processing pipelines, and API integrations.
+- **[JARVIS Agent](https://github.com/UzumakiNaruto123er/jarvis-agent)** — a personal AI assistant and automation project.
+- **[XO](https://github.com/UzumakiNaruto123er/XO)** — a two-player Tic-Tac-Toe game written in C, featuring win and draw detection and replay support.
 
-## Selected Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [JARVIS Agent](https://github.com/UzumakiNaruto123er/jarvis-agent) | Personal AI assistant and automation project. | Python, AI, Automation |
-| [XO](https://github.com/UzumakiNaruto123er/XO) | Two-player Tic-Tac-Toe game with win detection, draw detection, and replay functionality. | C |
-
-## GitHub Activity
+## GitHub Overview
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=UzumakiNaruto123er&show_icons=true&hide_border=true&rank_icon=github)](https://github.com/UzumakiNaruto123er)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=UzumakiNaruto123er&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/UzumakiNaruto123er)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UzumakiNaruto123er&layout=compact&hide_border=true)](https://github.com/UzumakiNaruto123er)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UzumakiNaruto123er&layout=compact&hide_border=true&theme=transparent)](https://github.com/UzumakiNaruto123er)
 
 </div>
 
@@ -64,6 +55,6 @@ I'm a developer focused on turning ideas into practical software. I enjoy buildi
 
 <div align="center">
 
-*Learn, build, improve, repeat.*
+**Learn. Build. Improve.**
 
 </div>
