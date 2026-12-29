@@ -2,9 +2,9 @@
 
 # Mohamed Amin G+
 
-### Software Developer · Automation & AI Enthusiast · Web Developer
+**Software Developer | AI & Automation | Web Development**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+AI+and+intelligent+automation;Developing+web+apps+and+developer+tools;Always+learning%2C+building%2C+improving)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+useful+software;Exploring+AI+and+automation;Developing+web+applications;Learning+through+building)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-UzumakiNaruto123er-181717?style=flat-square&logo=github)](https://github.com/UzumakiNaruto123er)
 
@@ -14,12 +14,11 @@
 
 ## About
 
-I build practical software, automate repetitive workflows, and explore ways to make development more efficient. My interests span backend and web development, AI-powered tools, data extraction, and software engineering.
+I develop software, build web applications, and automate workflows. My interests include AI-powered tools, backend systems, data extraction, and practical developer utilities.
 
 - **Languages:** Python, JavaScript, C
-- **Web development:** HTML, CSS, Node.js, APIs
-- **Automation:** Web scraping, data processing, workflow automation
-- **Current interests:** AI tooling, local models, developer tools, and financial-market research
+- **Web:** HTML, CSS, Node.js, REST APIs
+- **Focus:** AI tooling, automation, backend development, and software engineering
 
 ## Technologies
 
@@ -36,25 +35,19 @@ I build practical software, automate repetitive workflows, and explore ways to m
 
 </div>
 
-## Featured Work
+## Projects
 
-- **[JARVIS Agent](https://github.com/UzumakiNaruto123er/jarvis-agent)** — a personal AI assistant and automation project.
-- **[XO](https://github.com/UzumakiNaruto123er/XO)** — a two-player Tic-Tac-Toe game written in C, featuring win and draw detection and replay support.
+- JARVIS Agent
 
-## GitHub Overview
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=UzumakiNaruto123er&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/UzumakiNaruto123er)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UzumakiNaruto123er&layout=compact&hide_border=true&theme=transparent)](https://github.com/UzumakiNaruto123er)
-
-</div>
-
----
+## GitHub Statistics
 
 <div align="center">
 
-**Learn. Build. Improve.**
+<a href="https://github.com/UzumakiNaruto123er">
+  <img src="https://github-stats-extended.vercel.app/api?username=UzumakiNaruto123er&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/UzumakiNaruto123er">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=UzumakiNaruto123er&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used programming languages" />
+</a>
 
 </div>
