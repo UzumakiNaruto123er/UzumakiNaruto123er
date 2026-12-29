@@ -77,6 +77,7 @@ This index includes **all 44 public repositories** currently visible on my GitHu
 <details>
 <summary><strong>My public repositories</strong></summary>
 
+- [UzumakiNaruto123er](https://github.com/UzumakiNaruto123er/UzumakiNaruto123er) — This profile README repository
 - [Discord-Data-Cleanup](https://github.com/UzumakiNaruto123er/Discord-Data-Cleanup) — Discord Touch Wiper privacy-cleanup utility
 - [XO](https://github.com/UzumakiNaruto123er/XO) — Team-built command-line Tic-Tac-Toe game in C
 - [smartstich](https://github.com/UzumakiNaruto123er/smartstich)
